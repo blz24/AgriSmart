@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389461536478",
+    "project_id": "agrismart-a53f6",
+    "storage_bucket": "agrismart-a53f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389461536478:android:5266a2836f476ae496dc4f",
+        "android_client_info": {
+          "package_name": "com.example.agrismart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBypS_TU3ulE_sLnYF8dm_5JPUb0QXn2bQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
